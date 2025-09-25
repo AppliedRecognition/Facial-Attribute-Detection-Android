@@ -1,0 +1,1 @@
+sourceset_dependencies = '{":core/debug":[],":core/main":[],":core/release":[],":eyewear/debug":[],":eyewear/main":[],":eyewear/release":[],":facecovering/debug":[],":facecovering/main":[],":facecovering/release":[]}'

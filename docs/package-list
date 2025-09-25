@@ -1,0 +1,9 @@
+$dokka.format:html-v1
+$dokka.linkExtension:html
+
+module:core
+com.appliedrec.facialattributedetection.core
+module:eyewear
+com.appliedrec.facialattributedetection.eyewear
+module:facecovering
+com.appliedrec.facialattributedetection.facecovering
