@@ -6,7 +6,7 @@ import android.graphics.PointF
 import com.appliedrec.verid3.common.Face
 import com.appliedrec.verid3.common.FacialAttributeDetection
 import com.appliedrec.verid3.common.FacialAttributeDetectionResult
-import com.appliedrec.verid3.common.Image
+import com.appliedrec.verid3.common.IImage
 import com.appliedrec.verid3.common.SuspendingCloseable
 import com.appliedrec.verid3.common.serialization.toBitmap
 import java.io.File
@@ -49,7 +49,7 @@ abstract class FacialAttributeDetector<T>(modelPath: String) : FacialAttributeDe
 
     protected abstract fun resultFromModelOutput(output: FloatArray): FacialAttributeDetectionResult<T>
 
-    override suspend fun detect(face: Face, image: Image): FacialAttributeDetectionResult<T>? {
+    override suspend fun detect(face: Face, image: IImage): FacialAttributeDetectionResult<T>? {
         require(face.noseTip != null) {
             "Missing nose coordinate"
         }
