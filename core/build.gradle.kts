@@ -9,7 +9,7 @@ plugins {
     signing
 }
 
-version = "1.0.1"
+version = "1.0.2"
 
 android {
     namespace = "com.appliedrec.facialattributedetection.core"
@@ -20,9 +20,6 @@ android {
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         consumerProguardFiles("consumer-rules.pro")
-        ndk {
-            abiFilters += listOf("arm64-v8a", "x86_64")
-        }
     }
 
     buildTypes {
@@ -53,6 +50,8 @@ android {
         jniLibs {
             pickFirsts.add("lib/arm64-v8a/libonnxruntime.so")
             pickFirsts.add("lib/x86_64/libonnxruntime.so")
+            pickFirsts.add("lib/armeabi-v7a/libonnxruntime.so")
+            pickFirsts.add("lib/x86/libonnxruntime.so")
         }
     }
     ndkVersion = "28.2.13676358"
